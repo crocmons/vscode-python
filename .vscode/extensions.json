@@ -1,12 +1,7 @@
 {
-    // See https://go.microsoft.com/fwlink/?LinkId=827846
-    // for the documentation about the extensions.json format
     "recommendations": [
-        "charliermarsh.ruff",
-        "editorconfig.editorconfig",
+        "myml.vscode-markdown-plantuml-preview",
         "esbenp.prettier-vscode",
-        "dbaeumer.vscode-eslint",
-        "ms-python.python",
-        "ms-python.vscode-pylance"
+        "jebbs.plantuml"
     ]
 }
