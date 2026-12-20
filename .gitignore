@@ -6,7 +6,6 @@ log.log
 *.pyc
 *.vsix
 envVars.txt
-**/.vscode/.ropeproject/**
 **/testFiles/**/.cache/**
 *.noseids
 .nyc_output
@@ -49,3 +48,4 @@ dist/**
 package.nls.*.json
 l10n/
 python-env-tools/**
+config.bat
